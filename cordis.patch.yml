@@ -1,0 +1,3 @@
+- insert:
+    - id: plugin-daily
+      name: 'dsh-plugin-daily-panel'

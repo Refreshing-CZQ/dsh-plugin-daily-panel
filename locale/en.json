@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Plugin Daily",
+    "description": "Sidebar panel that collects each day's DSH plugin picks with risk notes, showing a red dot on the sidebar icon when a new push arrives."
+  }
+}

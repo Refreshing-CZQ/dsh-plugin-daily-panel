@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Plugin Daily">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#1f6feb" opacity="0.12"/>
+  <g fill="none" stroke="#1f6feb" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 35h10l4 7h12l4-7h10"/>
+    <path d="M18 17h28l6 18v11a5 5 0 0 1-5 5H17a5 5 0 0 1-5-5V35z"/>
+  </g>
+  <circle cx="47" cy="17" r="8" fill="#e5484d"/>
+  <circle cx="47" cy="17" r="8" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+</svg>
